@@ -254,7 +254,13 @@ class FunkinVideoSprite extends FlxVideoSprite
 	 */
 	public function onFormat(func:Void->Void, once:Bool = false, priority:Int = 0)
 	{
-		if (bitmap != null) bitmap.onFormatSetup.add(func, once, priority);
+		if (bitmap != null) { 
+            #if (hxvlc > "2.3.2") 
+            bitmap.onVideoFormatSetup.add(func, once, priority); 
+            #else 
+            bitmap.onFormatSetup.add(func, once, priority); 
+            #end 
+        }
 	}
 	
 	/**
