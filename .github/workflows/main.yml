@@ -44,11 +44,11 @@ jobs: # FUCK MY LIFE BROOOOO
                 cargo install --git https://github.com/ninjamuffin99/hmm-rs hmm-rs
                 hmm-rs clean
                 hmm-rs install
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib --global git hmm https://github.com/FunkinCrew/hmm funkin-patches
                 haxelib remove grig.audio
                 haxelib run hmm reinstall grig.audio
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib run lime rebuild cpp -release
                 
             - name: Compile build
@@ -89,11 +89,11 @@ jobs: # FUCK MY LIFE BROOOOO
                 cargo install --git https://github.com/ninjamuffin99/hmm-rs hmm-rs
                 hmm-rs clean
                 hmm-rs install
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib --global git hmm https://github.com/FunkinCrew/hmm funkin-patches
                 haxelib remove grig.audio
                 haxelib run hmm reinstall grig.audio
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib run lime rebuild cpp -release
             - name: Compile build
               run: haxelib run lime build Project.xml linux -D ${{inputs.buildFlags}}
@@ -124,11 +124,11 @@ jobs: # FUCK MY LIFE BROOOOO
                 cargo install --git https://github.com/ninjamuffin99/hmm-rs hmm-rs
                 hmm-rs clean
                 hmm-rs install
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib --global git hmm https://github.com/FunkinCrew/hmm funkin-patches
                 haxelib remove grig.audio
                 haxelib run hmm reinstall grig.audio
-                haxelib fixrepo
+                haxelib --global fixrepo
                 arch -x86_64 haxelib run lime rebuild cpp -release
             - name: Compile build
               run: arch -x86_64 haxelib run lime build Project.xml mac -D ${{inputs.buildFlags}}
@@ -159,11 +159,11 @@ jobs: # FUCK MY LIFE BROOOOO
                 cargo install --git https://github.com/ninjamuffin99/hmm-rs hmm-rs
                 hmm-rs clean
                 hmm-rs install
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib --global git hmm https://github.com/FunkinCrew/hmm funkin-patches
                 haxelib remove grig.audio
                 haxelib run hmm reinstall grig.audio
-                haxelib fixrepo
+                haxelib --global fixrepo
                 haxelib run lime rebuild cpp -release
             - name: Compile build
               run: haxelib run lime build Project.xml mac -D ${{inputs.buildFlags}}
